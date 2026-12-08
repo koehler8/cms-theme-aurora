@@ -12,6 +12,7 @@
 // package                 floor     reason                                   week
 const FLOORS = {
   '@koehler8/cms': ['1.5.4', 'devDependency baseline', '2026-11-23'],
+  terser: ['5.51.4', 'GHSA-6jpm-p5cq-9q44 fix', '2026-12-07'],
 };
 
 import { readFileSync } from 'node:fs';
